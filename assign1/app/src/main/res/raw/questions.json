@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1",
+    "question": "Tell me about yourself",
+    "answer": "I would highlight my educational background, key skills, relevant experiences, and career goals, focusing on aspects that align with the position I'm applying for.",
+    "category": "HR"
+  },
+  {
+    "id": "2",
+    "question": "What are your strengths?",
+    "answer": "My key strengths include problem-solving abilities, strong communication skills, adaptability to new technologies, and a proven track record of working effectively in team environments.",
+    "category": "HR"
+  },
+  {
+    "id": "3",
+    "question": "Where do you see yourself in 5 years?",
+    "answer": "In five years, I see myself growing with the company, taking on more responsibilities, and developing expertise in my field while contributing significantly to the team's success.",
+    "category": "HR"
+  },
+  {
+    "id": "4",
+    "question": "What is Object-Oriented Programming?",
+    "answer": "OOP is a programming paradigm based on objects containing data and methods. Key principles are encapsulation, inheritance, polymorphism, and abstraction.",
+    "category": "Java"
+  },
+  {
+    "id": "5",
+    "question": "Difference between ArrayList and LinkedList",
+    "answer": "ArrayList uses dynamic array, fast random access but slow insertions. LinkedList uses doubly linked list, fast insertions but slow random access.",
+    "category": "Java"
+  },
+  {
+    "id": "6",
+    "question": "What is Java Virtual Machine?",
+    "answer": "JVM is a virtual machine that enables Java bytecode to be executed on any platform, providing platform independence through 'write once, run anywhere' capability.",
+    "category": "Java"
+  },
+  {
+    "id": "7",
+    "question": "What is REST API?",
+    "answer": "REST is an architectural style for designing networked applications. It uses HTTP protocols and is stateless, cacheable, and has a uniform interface.",
+    "category": "Web"
+  },
+  {
+    "id": "8",
+    "question": "Difference between GET and POST",
+    "answer": "GET requests data and is idempotent, parameters in URL. POST submits data to be processed, not idempotent, parameters in request body.",
+    "category": "Web"
+  },
+  {
+    "id": "9",
+    "question": "What is JavaScript closure?",
+    "answer": "A closure is a function that has access to its own scope, the outer function's scope, and the global scope, even after the outer function has returned.",
+    "category": "Web"
+  },
+  {
+    "id": "10",
+    "question": "How do you handle conflict?",
+    "answer": "I believe in addressing conflicts directly but professionally, listening to all perspectives, finding common ground, and working towards a solution that benefits the team.",
+    "category": "Soft Skills"
+  },
+  {
+    "id": "11",
+    "question": "Describe a challenging situation",
+    "answer": "I once faced a tight deadline where I prioritized tasks, communicated clearly with stakeholders, and worked efficiently to deliver quality results on time.",
+    "category": "Soft Skills"
+  },
+  {
+    "id": "12",
+    "question": "What is your leadership style?",
+    "answer": "I believe in servant leadership - supporting team members, facilitating their growth, and leading by example while encouraging collaboration and innovation.",
+    "category": "Soft Skills"
+  },
+  {
+    "id": "13",
+    "question": "Current tech trends",
+    "answer": "Key trends include AI and machine learning, cloud computing, IoT, cybersecurity, and remote collaboration tools shaping the digital transformation.",
+    "category": "General Knowledge"
+  },
+  {
+    "id": "14",
+    "question": "Importance of continuous learning",
+    "answer": "In the rapidly evolving tech industry, continuous learning is crucial to stay relevant, adapt to new technologies, and bring innovative solutions to challenges.",
+    "category": "General Knowledge"
+  },
+  {
+    "id": "15",
+    "question": "What is Agile methodology?",
+    "answer": "Agile is an iterative approach to project management that emphasizes flexibility, customer collaboration, and delivering working software in short cycles.",
+    "category": "General Knowledge"
+  }
+]

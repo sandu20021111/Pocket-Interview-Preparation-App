@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Pocket Interview Prep</string>
+    <string name="get_started">Get Started</string>
+    <string name="welcome_message">Your pocket companion for interview success</string>
+    <string name="home">Home</string>
+    <string name="add_question">Add Question</string>
+    <string name="questions">Questions</string>
+    <string name="search_hint">Search questions...</string>
+    <string name="categories">Categories</string>
+    <string name="hr">HR Questions</string>
+    <string name="java">Java</string>
+    <string name="web">Web Development</string>
+    <string name="soft_skills">Soft Skills</string>
+    <string name="general_knowledge">General Knowledge</string>
+    <string name="question_title">Question Title</string>
+    <string name="question_title_hint">Enter question title</string>
+    <string name="answer">Answer</string>
+    <string name="answer_hint">Enter answer</string>
+    <string name="category">Category</string>
+    <string name="select_category">Select Category</string>
+    <string name="save_question">Save Question</string>
+    <string name="bookmark">Bookmark</string>
+    <string name="remove_bookmark">Remove Bookmark</string>
+</resources>
